@@ -15,50 +15,72 @@
         <form action="" method="get">
             <fieldset>
                 <legend>Preenchimento Tecnico</legend>
-                 <!--Dados obrigatiorios-->
-            <label for="numberOrderService">Ordem de serviço</label>
-            <input type="number" name="numberOrderService" pattern=" [1-100]{3}" max="100" required>
-            <br>
-            <label for="technicianName">Nome do técnico</label>
-            <input type="text" name="technicianName" required>
-            <br>
-            <label for="nameClient">Nome do Condominio </label>
-            <input type="text" name="nameClient" required>
-            <br>
-            <label for="address">Endereço do condominio </label>
-            <input type="text" name="address" required>
-            <br>
-            <label for="localPerson">Responsável pelo local</label>
-            <input type="text" name="localPerson">
-            <br>
-            <label for="userPhoneNumber">Telefone para contato</label>
-            <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="{11}11111-1111">
-            <br>
-            <label for="executionDay">Dia em que serviço sera prestado </label>
-            <input type="date" name="executionDay" required>
-            <br>
-            <label for="address">CEP </label>
-            <input type="text" name="address">
-            <br>
+                <!--Dados obrigatiorios-->
+                <label for="numberOrderService">Ordem de serviço</label>
+                <input type="number" name="numberOrderService" pattern=" [1-100]{3}" max="100" required>
+                <br>
 
-            <label for="address">Bairro </label>
-            <input type="text" name="address">
-            <br>
-            <label for="address">UF </label>
-            <input type="text" name="address">
-            <br>
-            <label for="address">status </label>
-            <input type="text" name="address">
-            <br>
-            <label for="fotoLocal">local que será feito serviço </label>
-            <input type="file" accept="image/*" name="fotoLocal">
-            <br>
+                <label for="technicianName">Nome do técnico</label>
+                <input type="text" name="technicianName" required>
+                <br>
+                
+                <label for="nameClient">Nome do Condominio </label>
+                <input type="text" name="nameClient" required>
+                <br>
+
+                <label for="localPerson">Responsável pelo local</label>
+                <input type="text" name="localPerson">
+                <br>
+                <label for="userPhoneNumber">Telefone para contato</label>
+                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="{11}11111-1111">
+                <br>
+                <label for="executionDay">Dia em que serviço sera prestado </label>
+                <input type="date" name="executionDay" required>
+                <br>
+            <fieldset>
+                    <legend>Endereço do estabelecimento</legend>
+                    <label for="address"> CEP </label>
+                    <input type="text" name="address">
+                    <br>
+                    <label for="address">Endereço do condominio </label>
+                    <input type="text" name="address" required>
+                    <br>
+                    <label for="address">Bairro </label>
+                    <input type="text" name="address">
+                    <br>
+                    <label for="address">UF </label>
+                    <select name="UF">
+                        <option value="selecione...">Selecione ...</option>
+                        <option value="SP">SP</option>
+                        <option value="RJ">RJ</option>
+                        <option value="BA">BA</option>
+                        <option value="PR">PR</option>
+                        <option value="AM">AM</option>
+                        <option value="ES">ES</option>
+                    </select>
+                    <br>
+                </fieldset>
+                <fieldset>
+                    <legend>Status protocolo</legend>
+                    <label for="address">status </label>
+                    <select name="status" >
+                        <option value="selecione...">Selecione ...</option>
+                        <option value="Pendente de Agendamento">Pendente de Agendamento</option>
+                        <option value="Pendente de orçamento">Pendente de orçamento</option>
+                        <option value="Pendente de Agendamento">Agendado</option>
+                        <option value="Pendente de Agendamento">Cancelado</option>
+                        
+                    </select>
+                <br>
+                </fieldset>
+                
+                <label for="fotoLocal">local que será feito serviço </label>
+                <input type="file" accept="image/*" name="fotoLocal">
+                <br>
 
             </fieldset>
-           
+
             <button type="submit">Enviar</button>
-
-
         </form>
 
 
